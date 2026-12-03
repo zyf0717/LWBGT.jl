@@ -1,9 +1,9 @@
 # LWBGT.jl
 
-[![CI](https://github.com/zyf0717/LWBGT.jl/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/zyf0717/LWBGT.jl/actions/workflows/ci.yml)
-[![Julia ≥1.10](https://img.shields.io/badge/Julia-1.10%2B-9558B2?logo=julia)](Project.toml)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![JuliaHub package version](https://docs.platform.juliahub.com/General/LWBGT/stable/version.svg)](https://docs.platform.juliahub.com/General/LWBGT/stable/)
+[![Julia ≥1.10](https://img.shields.io/badge/Julia-1.10%2B-9558B2?logo=julia)](Project.toml)
+[![CI](https://github.com/zyf0717/LWBGT.jl/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/zyf0717/LWBGT.jl/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
 Thin Julia binding to the stable FFI v1 interface of the C library
 [`lwbgt`](https://github.com/zyf0717/lwbgt), the reference-compatible
