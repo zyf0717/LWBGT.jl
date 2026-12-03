@@ -80,6 +80,21 @@ end
     @test esat(273.15; phase=1) == esat(273.15, 1)
 end
 
+@testset "psychrometric opt-out" begin
+    inputs = [SINGAPORE, SOLVER_FAILURE]
+    full = calculate_batch(inputs)
+    @test full[1].psychrometric_wet_bulb_c != -9999.0f0
+    expected = map(full) do result
+        Result(result.status, result.estimated_wind_speed_m_s,
+               result.globe_temperature_c, result.natural_wet_bulb_c,
+               -9999.0f0, result.wbgt_c)
+    end
+    @test calculate(SINGAPORE; psychrometric=false) == expected[1]
+    @test calculate(inputs; psychrometric=false) == expected
+    @test calculate_batch(Tuple(inputs); psychrometric=false) == expected
+    @test isempty(calculate_batch((); psychrometric=false))
+end
+
 @testset "batch contract" begin
     night = with_input(SINGAPORE; hour=2, solar_w_m2=0.0)
     inputs = [night, SINGAPORE, SOLVER_FAILURE]
