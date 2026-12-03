@@ -1,7 +1,7 @@
 name = "LWBGT"
 uuid = "6179963f-d197-4f12-88b2-ca124f9228fe"
 authors = ["Yifei Zheng <zyf0717@gmail.com>"]
-version = "0.1.0"
+version = "1.3.0"
 
 [deps]
 lwbgt_jll = "cf665c29-16db-5973-80e9-eb7e043c22cf"
@@ -15,4 +15,4 @@ test = ["Test"]
 [compat]
 Test = "1"
 julia = "1.10"
-lwbgt_jll = "1.1.0"
+lwbgt_jll = "1.3.0"

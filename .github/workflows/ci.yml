@@ -44,8 +44,8 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: zyf0717/lwbgt
-          # Source revision used by the lwbgt_jll v1.1.0 recipe.
-          ref: b6c49eff1d34738ae40f1d6b51a62cc3a5d0e83d
+          # Source revision used by the lwbgt_jll v1.3.0 recipe.
+          ref: dbd4c41e2d345523be431fca62e0d946f9115cbe
           path: native
       - name: Compare Julia with C consumers of the JLL
         if: runner.os == 'Linux' && matrix.julia == '1'

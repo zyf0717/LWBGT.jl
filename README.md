@@ -17,6 +17,7 @@ package does not validate, clamp, convert, or replace solver failures.
 
 See also the [Python](https://pypi.org/project/lwbgt/),
 [R](https://doi.org/10.32614/CRAN.package.lwbgt),
+[JavaScript and TypeScript](https://www.npmjs.com/package/lwbgt),
 [Swift](https://github.com/zyf0717/lwbgt#swiftpm), and
 [C](https://github.com/zyf0717/lwbgt#native-c) versions.
 
@@ -77,6 +78,9 @@ Temperatures in `Result` are in °C. `esat` accepts kelvin and returns hPa;
 `phase=0` selects water and `phase=1` ice. `Result.status == 0` indicates success;
 `-1` indicates a failed calculation. Failed fields retain the native
 `-9999.0f0` sentinel; a solver failure can leave other fields finite.
+
+Pass `psychrometric=false` to `calculate` or `calculate_batch` to skip the
+psychrometric wet-bulb calculation. The skipped field is set to `-9999.0f0`.
 
 The native batch call is serial. Independent Julia tasks may call the package
 concurrently because the kernel has no mutable calculation state and each call
